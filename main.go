@@ -6,7 +6,7 @@ import (
 	"net"
 )
 
-var host string = "127.0.0.1"
+var host string = ""
 var port string = "8080"
 
 func main() {
